@@ -47,6 +47,6 @@ Project: RobotProject2 - Using Agile with micro:bit Robot (Face Recognition)
 |---|---|---|
 | Verify all three enrolled face IDs on the micro:bit | Developer | Done |
 | Verify the SHA-256 log file exists | Developer | Done |
-| Record the five-minute demonstration video | Product Owner / Developer | Planned |
+| Record the five-minute demonstration video | Product Owner / Developer | Done |
 | Merge all role branches into `main` | Scrum Master | Done |
-| Complete the technical report and presentation | Product Owner | Planned |
+| Complete the technical report and presentation | Product Owner | Done |

@@ -65,7 +65,7 @@ style_header(ws, 12, 1, len(headers))
 sprints = [
     (1, "Days 1-3", "Build the robot platform, LED number display, movement and Agile setup", "US-01, US-02, US-03, US-08", 14, 14, "Done"),
     (2, "Days 4-6", "Recognise three faces on the K210 and send the face ID to the micro:bit", "US-04, US-05, US-07", 16, 16, "Done"),
-    (3, "Days 7-9", "Add face-feature hashing, complete integration and prepare delivery artefacts", "US-06, US-09, US-10", 15, 10, "In progress"),
+    (3, "Days 7-9", "Add face-feature hashing, complete integration and prepare delivery artefacts", "US-06, US-09, US-10", 15, 15, "Done"),
 ]
 for r, values in enumerate(sprints, start=13):
     for c, value in enumerate(values, start=1):
@@ -139,7 +139,7 @@ ws["A1"].font = TITLE_FONT
 burndown = [
     ("Sprint 1 Burndown", [14, 10, 6, 0], [14, 9, 5, 0]),
     ("Sprint 2 Burndown", [16, 12, 6, 0], [16, 11, 5, 0]),
-    ("Sprint 3 Burndown", [15, 11, 5, 5], [15, 10, 5, 0]),
+    ("Sprint 3 Burndown", [15, 11, 5, 0], [15, 10, 5, 0]),
 ]
 start_row = 3
 for title, actual, planned in burndown:
